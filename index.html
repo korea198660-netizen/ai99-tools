@@ -113,6 +113,8 @@ h2{font-size:clamp(1.9rem,4.5vw,2.7rem);margin:0 0 14px;color:var(--gold3)}
 .price-box .amount{font-family:"Amiri",serif;font-size:2.6rem;font-weight:700;color:var(--gold2);line-height:1}
 .price-box .cur{color:var(--muted);font-size:1rem}
 .price-box small{display:block;color:var(--faint);font-size:.86rem}
+.price-box .old-amount{font-family:"Amiri",serif;font-size:1.5rem;color:var(--faint);text-decoration:line-through;text-decoration-thickness:2px;line-height:1}
+.launch-badge{display:inline-block;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a1305;font-weight:700;border-radius:999px;padding:2px 12px;font-size:.85rem;margin-bottom:6px}
 .hero-note{color:var(--faint);font-size:.92rem;margin-top:16px}
 .cover-wrap{position:relative;justify-self:center;perspective:1200px}
 .cover-wrap::after{content:"";position:absolute;inset:auto 6% -26px;height:44px;background:radial-gradient(50% 100% at 50% 0,rgba(201,162,75,.4),transparent 72%);filter:blur(10px)}
@@ -759,8 +761,9 @@ html[data-theme="light"] .icon-action.wa-share{color:#0d7a38}
       </div>
       <div class="price-row">
         <div class="price-box">
+          <span class="old-amount" aria-label="السعر قبل عرض الإطلاق 2000 ريال">2000</span>
           <span class="amount">1000</span>
-          <span><span class="cur">ريال سعودي</span><small>الكتاب + الكورس الكامل</small></span>
+          <span><span class="launch-badge">عرض الإطلاق: 1000 بدل 2000 ريال</span><span class="cur">ريال سعودي</span><small>الكتاب + الكورس الكامل</small></span>
         </div>
         <a class="btn" href="#free-courses">شوف الـ50 كورس المجاني</a>
         <a class="btn ghost" href="#order">اطلب الباقة الآن</a>
@@ -1363,7 +1366,7 @@ html[data-theme="light"] .icon-action.wa-share{color:#0d7a38}
           <div class="sum-row"><span>جلسات التدريب الشخصي</span><span>مواعيدها تُنسّق حسب المتاح عند الحجز</span></div>
           <div class="sum-row"><span>كل الأدوات الـ99 مجانية أو بخطة مجانية — بدون اشتراك مدفوع إلزامي</span><span>مشمول</span></div>
           <div class="sum-row guar"><span>ضمان الاستفادة — استرداد كامل المبلغ المدفوع (1000 ريال) بشروطه المعلنة</span><span>مضمون ✓</span></div>
-          <div class="sum-row total"><span>الإجمالي</span><b>1000 ريال</b></div>
+          <div class="sum-row total"><span>الإجمالي — عرض الإطلاق</span><b><s style="color:var(--faint);font-weight:400">2000 ريال</s> 1000 ريال</b></div>
         </div>
         <div class="wa">
           <span class="ic" aria-hidden="true">
